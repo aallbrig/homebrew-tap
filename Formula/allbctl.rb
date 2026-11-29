@@ -1,21 +1,21 @@
 class Allbctl < Formula
   desc "CLI tool for managing and inspecting your development environment"
   homepage "https://aallbrig.github.io/allbctl"
-  version "0.1.3"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/aallbrig/allbctl/releases/download/v0.1.3/allbctl-darwin-amd64.tar.gz"
-      sha256 "26a34d9e31e20def43063909ca5881bfebdea99d8a69ce447e2e749f6e7032a7"
+      url "https://github.com/aallbrig/allbctl/releases/download/v0.2.0/allbctl-darwin-amd64.tar.gz"
+      sha256 "a4ebd1cd35e6569c185304ef6b252c104abc3169d07ddd4056c615fb7dbe4b17"
 
       def install
         bin.install "allbctl_darwin_amd64" => "allbctl"
       end
     end
     on_arm do
-      url "https://github.com/aallbrig/allbctl/releases/download/v0.1.3/allbctl-darwin-arm64.tar.gz"
-      sha256 "b8fd29c4cd4f4b7f2eb3f73c94873052a87f852a0bf03216a0a675abe179d896"
+      url "https://github.com/aallbrig/allbctl/releases/download/v0.2.0/allbctl-darwin-arm64.tar.gz"
+      sha256 "98ea448f49c754ad62aaec8dbfb17730f7f13502e9ae38f50ad32369bfdeb0d5"
 
       def install
         bin.install "allbctl_darwin_arm64" => "allbctl"
@@ -25,16 +25,16 @@ class Allbctl < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/aallbrig/allbctl/releases/download/v0.1.3/allbctl-linux-amd64.tar.gz"
-      sha256 "a0f77a7d3e3a622843f5a7acce0062b0aea8bdb41da698af6af75fe3f17e3fd2"
+      url "https://github.com/aallbrig/allbctl/releases/download/v0.2.0/allbctl-linux-amd64.tar.gz"
+      sha256 "dd7171de1055dfab8c85e66c6b713d3ff711a4747219eafd815fda25751fedcc"
 
       def install
         bin.install "allbctl_linux_amd64" => "allbctl"
       end
     end
     on_arm do
-      url "https://github.com/aallbrig/allbctl/releases/download/v0.1.3/allbctl-linux-arm64.tar.gz"
-      sha256 "6dc1aef843a643e9b388df47e792a9388bbc6b13fb379393179a1d492f3c5888"
+      url "https://github.com/aallbrig/allbctl/releases/download/v0.2.0/allbctl-linux-arm64.tar.gz"
+      sha256 "6b7d5866b4eb0fcb0e2a09cf4f32049e40ae0ec1e1c11aebec692481ce5f5eb5"
 
       def install
         bin.install "allbctl_linux_arm64" => "allbctl"
