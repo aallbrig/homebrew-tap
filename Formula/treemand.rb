@@ -1,13 +1,13 @@
 class Treemand < Formula
   desc "Visualize and interact with any CLI tool's command hierarchy as a tree"
   homepage "https://treemand.dev"
-  version "0.23.1"
+  version "0.23.2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/aallbrig/treemand/releases/download/v0.23.1/treemand_darwin_amd64.tar.gz"
-      sha256 "636591670d859d5668f7736cfec762ef746a368417db5c652dd0abbcab263c8b"
+      url "https://github.com/aallbrig/treemand/releases/download/v0.23.2/treemand_darwin_amd64.tar.gz"
+      sha256 "e12aeffecc05c1865600e6e4a1d106a65a80d81bb38584ac3b656885bd22eead"
 
       def install
         bin.install "treemand_darwin_amd64" => "treemand"
@@ -15,8 +15,8 @@ class Treemand < Formula
       end
     end
     on_arm do
-      url "https://github.com/aallbrig/treemand/releases/download/v0.23.1/treemand_darwin_arm64.tar.gz"
-      sha256 "0f9e248d01ae9fd74aaa95c0c974f5f9d1d80ec775bd9c7d9c473736948e2e54"
+      url "https://github.com/aallbrig/treemand/releases/download/v0.23.2/treemand_darwin_arm64.tar.gz"
+      sha256 "c236d250d46e8297171a58c371616f1f261e977a691f8dda7bb09b0ee29f91af"
 
       def install
         bin.install "treemand_darwin_arm64" => "treemand"
@@ -27,8 +27,8 @@ class Treemand < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/aallbrig/treemand/releases/download/v0.23.1/treemand_linux_amd64.tar.gz"
-      sha256 "c6c9ae963824423ebf5b2bbd90a9a54dce315f77a4b9b8af7840df517b135a39"
+      url "https://github.com/aallbrig/treemand/releases/download/v0.23.2/treemand_linux_amd64.tar.gz"
+      sha256 "d0e2ceabeeec7c40fc930de84051c9b93a485147895d6220b9d449add12f91b6"
 
       def install
         bin.install "treemand_linux_amd64" => "treemand"
@@ -36,8 +36,8 @@ class Treemand < Formula
       end
     end
     on_arm do
-      url "https://github.com/aallbrig/treemand/releases/download/v0.23.1/treemand_linux_arm64.tar.gz"
-      sha256 "a5e583ad3250a72b69b1ffe8efe90ac87312bd941c435348d3d85be504729b64"
+      url "https://github.com/aallbrig/treemand/releases/download/v0.23.2/treemand_linux_arm64.tar.gz"
+      sha256 "a3bdb53f13d7b8e26e38e85f97bdcbde6757d55eaf8ac945d4a7017ea63beaf0"
 
       def install
         bin.install "treemand_linux_arm64" => "treemand"
